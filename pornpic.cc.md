@@ -1,4 +1,4 @@
-# 永久的地址发布页：https://793.name
+# 永久发布地址：https://793.name
 
 ## 永久的域名：**pornpic.cc**
 
